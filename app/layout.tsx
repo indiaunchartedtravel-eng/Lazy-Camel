@@ -9,5 +9,5 @@ export const metadata: Metadata = {
   twitter: { card: "summary_large_image", title: "Lazy Camel | Jaisalmer Desert Experiences", description: "Find your kind of desert in Jaisalmer, Rajasthan." },
 };
 export default function RootLayout({ children }: { children: React.ReactNode }) {
-  return <html lang="en"><body><header><Link className="logo" href="/">LAZY CAMEL <small>JAISALMER · RAJASTHAN</small></Link><nav><Link href="/experiences">Experiences</Link><Link href="/booking">Enquire</Link></nav></header><main>{children}</main><footer><strong>LAZY CAMEL</strong><br />Discover Jaisalmer. Experience the desert.<br />Jaisalmer, Rajasthan, India</footer></body></html>;
+  return <html lang="en"><body><header><Link className="logo" href="/">LAZY CAMEL <small>JAISALMER · RAJASTHAN</small></Link><nav><Link href="/experiences">Experiences</Link><Link href="/booking">Enquire</Link></nav></header><main>{children}</main><footer><strong>LAZY CAMEL</strong><br />Discover Jaisalmer. Experience the desert.<br />Jaisalmer, Rajasthan, India<br /><small>Preview contact: +91 00000 00000 (demo only)</small></footer></body></html>;
 }
